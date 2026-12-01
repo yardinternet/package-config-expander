@@ -28,6 +28,9 @@ return [
 		'Yard\ConfigExpander\Mail\MailServiceProvider' => [
 			'enabled' => true,
 		],
+		'Yard\ConfigExpander\Media\MediaServiceProvider' => [
+			'enabled' => true,
+		],
 	],
 	'defaults' => [
 		'admin' => [
